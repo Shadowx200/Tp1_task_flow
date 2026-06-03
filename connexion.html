@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Connexion</title>
+    <link rel="stylesheet" href="css/connexion.css" />
+    <script src="js/validationConnexion.js" defer></script>
+  </head>
+  <body>
+    <div class="bodyContainer">
+      <header class="header">
+        <div class="headerGauche">
+          <img src="images/TaskFlowlogo.png" alt="image task flow logo" />
+          <h3>Task Flow</h3>
+        </div>
+        <nav class="headerContainer">
+          <a href="accueil.html">Accueil</a>
+          <a href="accueil.html #sectionFonctionnalite">Fonctionnalités</a>
+          <a href="accueil.html #sectionPlans">Tarifs</a>
+          <a href="tableauBord.html">Tableau de bord</a>
+
+          <div class="headerButtons">
+            <a href="connexion.html"
+              ><button class="btnConnexion">Connexion</button></a
+            >
+            <a href="inscription.html"
+              ><button class="btnSinscrire">S'inscrire</button></a
+            >
+          </div>
+        </nav>
+      </header>
+
+      <main>
+        <section class="login">
+          <h1 class="login__title">Bienvenue de retour !</h1>
+          <p class="login__text">Connectez-vous à votre compte</p>
+
+          <form
+            class="login__form"
+            id="form"
+            action="connexion.html"
+            method="post"
+            novalidate
+          >
+            <div class="login__group">
+              <label class="login__label" for="email">Adresse courriel:</label>
+              <input class="login__input" id="email" name="email" type="text" />
+              <div class="login__error errorEmail"></div>
+            </div>
+
+            <div class="login__group">
+              <label class="login__label" for="password">Mot de passe:</label>
+              <input
+                class="login__input"
+                id="password"
+                name="password"
+                type="password"
+              />
+              <div class="login__error errorPassword"></div>
+
+              <div class="login__options">
+                <label class="login__remember">
+                  <input type="checkbox" name="seRappeler" />
+                  <span>Se souvenir de moi</span>
+                </label>
+
+                <a href="#" class="login__forgot">Mot de passe oublié</a>
+              </div>
+            </div>
+
+            <button type="submit" class="login__button login__button--primary">
+              Se connecter
+            </button>
+          </form>
+        </section>
+      </main>
+
+      <footer>
+        <div class="footerContainer">
+          <div class="footerGauche">
+            <img src="images/TaskFlowlogo.png" alt="logo du site web" />
+            <h3>TaskFlow</h3>
+          </div>
+          <div class="footerDroite">
+            <p>Réseaux sociaux :</p>
+            <div class="icons">
+              <a href="#">f</a>
+              <a href="#">in</a>
+              <a href="#">X</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>

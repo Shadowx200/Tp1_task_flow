@@ -1,10 +1,216 @@
 <!doctype html>
-<html lang="en">
+<html lang="fr">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Document</title>
+    <title>Inscription</title>
+    <link rel="stylesheet" href="css/inscription.css" />
+    <script src="js/validationInscription.js" defer></script>
   </head>
-  <body></body>
+  <body>
+    <div class="bodyContainer">
+      <header class="header">
+        <div class="headerGauche">
+          <img src="images/TaskFlowlogo.png" alt="image task flow logo" />
+          <h3>Task Flow</h3>
+        </div>
+        <nav class="headerContainer">
+          <a href="accueil.html">Accueil</a>
+          <a href="accueil.html #sectionFonctionnalite">Fonctionnalités</a>
+          <a href="accueil.html #sectionPlan">Tarifs</a>
+          <a href="tableauBord.html">Tableau de bord</a>
+          
+          <div class="headerButtons">
+            <a href="connexion.html"><button class="btnConnexion">Connexion</button></a>
+            <a href="inscription.html"><button class="btnSinscrire">S'inscrire</button></a>
+          </div>
+        </nav>
+      </header>
+      <main class="signup" id="contenu-principal">
+        <div class="inscriptionContainer">
+          <h1 class="signup__title">Créer votre compte</h1>
+          <p class="signup__text">Pour commencer, remplissez le formulaire ci-dessous</p>
+
+          <form class="form" id="formInscription" action="inscription.html" method="post" novalidate>
+            <fieldset class="form__section">
+              <legend class="form__legend">Informations personnelles</legend>
+
+              <div class="form__row">
+                <div class="form__group">
+                  <label class="form__label" for="prenom">Votre prénom :</label>
+                  <input class="form__input" type="text" id="prenom" placeholder="Entrez votre prénom" />
+                  <div class="form__error"></div>
+                </div>
+
+                <div class="form__group">
+                  <label class="form__label" for="nom">Votre nom :</label>
+                  <input class="form__input" type="text" id="nom" placeholder="Entrez votre nom" />
+                  <div class="form__error"></div>
+                </div>
+              </div>
+
+              <div class="form__row">
+                <div class="form__group">
+                  <label class="form__label" for="email">Votre courriel :</label>
+                  <input class="form__input" type="email" id="email" placeholder="exemple@hotmail.com" />
+                  <div class="form__error"></div>
+                </div>
+
+                <div class="form__group">
+                  <label class="form__label" for="telephone">Téléphone facultatif :</label>
+                  <input class="form__input" type="tel" id="telephone" placeholder="Votre numéro" />
+                  <div class="form__error"></div>
+                </div>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="dateNaissance">Date de naissance :</label>
+                <input class="form__input" type="date" id="dateNaissance" />
+                <div class="form__error"></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form__section">
+              <legend class="form__legend">Informations de l'entreprise</legend>
+
+              <div class="form__group">
+                <label class="form__label" for="entreprise">Nom de l'entreprise :</label>
+                <input class="form__input" type="text" id="entreprise" />
+                <div class="form__error"></div>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="secteur">Secteur d'activité :</label>
+                <select class="form__input" id="secteur">
+                  <option value="">Choisir un secteur</option>
+                  <option value="technologie">Technologie</option>
+                  <option value="marketing">Marketing</option>
+                  <option value="finance">Finance</option>
+                  <option value="sante">Santé</option>
+                  <option value="education">Éducation</option>
+                  <option value="autre">Autre</option>
+                </select>
+                <div class="form__error"></div>
+              </div>
+
+              <div class="form__group">
+                <p class="form__label">Taille de l'équipe :</p>
+
+                <label class="form__choice">
+                  <input type="radio" name="tailleEquipe" value="1" />
+                  1 personne
+                </label>
+
+                <label class="form__choice">
+                  <input type="radio" name="tailleEquipe" value="2-10" />
+                  2-10
+                </label>
+
+                <label class="form__choice">
+                  <input type="radio" name="tailleEquipe" value="11-50" />
+                  11-50
+                </label>
+
+                <label class="form__choice">
+                  <input type="radio" name="tailleEquipe" value="51+" />
+                  51 et plus
+                </label>
+
+                <div class="form__error" id="tailleEquipeError"></div>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="siteWeb">Site web facultatif :</label>
+                <input class="form__input" type="url" id="siteWeb" placeholder="https://exemple.com" />
+                <div class="form__error"></div>
+              </div>
+            </fieldset>
+
+            <fieldset class="form__section">
+              <legend class="form__legend">Paramètres du compte</legend>
+
+              <div class="form__group">
+                <label class="form__label" for="username">Nom d'utilisateur :</label>
+                <input class="form__input" type="text" id="username" />
+                <div class="form__error"></div>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="password">Mot de passe :</label>
+                <input class="form__input" type="password" id="password" />
+                <p id="forcePassword"></p>
+                <div class="form__error"></div>
+              </div>
+
+              <div class="form__group">
+                <label class="form__label" for="confirmPassword">Confirmer le mot de passe :</label>
+                <input class="form__input" type="password" id="confirmPassword" />
+                <div class="form__error"></div>
+              </div>
+
+              <div class="form__group">
+                <p class="form__label">Plan choisi :</p>
+
+                <label class="form__choice">
+                  <input type="radio" name="plan" value="gratuit" />
+                  Gratuit
+                </label>
+
+                <label class="form__choice">
+                  <input type="radio" name="plan" value="pro" />
+                  Pro - 9,99$/mois
+                </label>
+
+                <label class="form__choice">
+                  <input type="radio" name="plan" value="entreprise" />
+                  Entreprise - 29,99$/mois
+                </label>
+
+                <div class="form__error" id="planError"></div>
+              </div>
+
+              <div class="form__group">
+                <label class="form__choice">
+                  <input type="checkbox" id="conditions" />
+                  J'accepte les conditions d'utilisation
+                </label>
+                <div class="form__error" id="conditionsError"></div>
+              </div>
+
+              <div class="form__group">
+                <label class="form__choice">
+                  <input type="checkbox" id="newsletter" />
+                  Je souhaite recevoir les nouveautés
+                </label>
+              </div>
+            </fieldset>
+
+            <div id="messageSucces"></div>
+
+            <button type="submit" class="form__button form__button--primary">
+              Créer le compte
+            </button>
+          </form>
+        </div>
+      </main>
+
+      <footer>
+        <div class="footerContainer">
+          <div class="footerGauche">
+            <img src="images/TaskFlowlogo.png" alt="logo du site web" />
+            <h3>TaskFlow</h3>
+          </div>
+          <div class="footerDroite">
+            <p>Réseaux sociaux :</p>
+            <div class="icons">
+              <a href="#">f</a>
+              <a href="#">in</a>
+              <a href="#">X</a>
+            </div>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+  </body>
 </html>
-<plaintext>asd</plaintext>

@@ -1,0 +1,408 @@
+.bodyContainer {
+  max-width: 1200px;
+  margin: auto;
+  background-color: #eef7ff;
+}
+
+body {
+  background-color: bisque;
+}
+
+.header {
+  background-color: lightblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border: solid;
+}
+
+.headerGauche {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.headerGauche h3 {
+  margin: 0;
+}
+
+header img {
+  width: 50px;
+  height: 45px;
+  border: 1px solid;
+}
+
+.headerContainer {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-right: 50px;
+}
+
+a:hover {
+  border-bottom: solid black;
+}
+
+.headerContainer a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+}
+
+.headerButtons {
+  display: flex;
+}
+
+.btnConnexion {
+  background-color: white;
+  border: solid;
+  padding: 5px 15px;
+}
+
+.btnSinscrire {
+  background-color: gray;
+  border: solid;
+  padding: 5px 15px;
+}
+
+.sectionContainer {
+  display: flex;
+  border-left: solid;
+  border-right: solid;
+  border-bottom: solid;
+  padding-bottom: 75px;
+}
+
+.projetDescription {
+  margin-top: 50px;
+  width: 35%;
+  margin-left: 50px;
+}
+
+.projetDescription h2 {
+  margin-top: 30px;
+}
+
+.imageProjet1 {
+  margin-top: 60px;
+  margin-left: 325px;
+}
+
+.imageProjet1 img {
+  width: 350px;
+  height: 200px;
+  border: solid;
+}
+
+.btn1 {
+  background-color: gray;
+  border: solid;
+  padding: 5px 15px;
+}
+
+.btn2 {
+  background-color: white;
+  border: solid;
+  padding: 5px 15px;
+}
+
+.fonctionContainer {
+  border-left: solid;
+  border-right: solid;
+  padding-top: 1px;
+  padding-bottom: 30px;
+}
+
+.fonctionnalités {
+  text-align: center;
+  margin-top: 25px;
+  margin-bottom: 25px;
+}
+
+.tableau {
+  margin-left: 10%;
+  display: flex;
+  gap: 50px;
+}
+
+.tableau1 {
+  width: 200px;
+  height: 225px;
+  border: solid black;
+}
+
+.tableau1Icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid gray;
+  margin: 0 auto 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+.gestionTache {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.gestionText {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.tableau2 {
+  width: 200px;
+  height: 225px;
+  border: solid black;
+}
+
+.tableau2Icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid gray;
+  margin: 0 auto 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+.collaboration {
+  margin-top: 25px;
+  text-align: center;
+}
+.collaborationText {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.tableau3 {
+  width: 200px;
+  height: 225px;
+  border: solid black;
+}
+
+.tableau3Icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid gray;
+  margin: 0 auto 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+.projetsSuivi {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.suiviText {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.tableau4 {
+  width: 200px;
+  height: 225px;
+  border: solid black;
+}
+
+.tableau4Icon {
+  width: 40px;
+  height: 40px;
+  border: 1px solid gray;
+  margin: 0 auto 15px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 30px;
+}
+
+.notification {
+  margin-top: 25px;
+  text-align: center;
+}
+
+.notificationText {
+  margin-top: 50px;
+  text-align: center;
+}
+
+.plansTitre {
+  margin-top: 50px;
+  margin-left: 45%;
+}
+
+.containerPlan {
+  border-left: solid;
+  border-right: solid;
+  padding-top: 1px;
+  padding-bottom: 30px;
+}
+
+.plansContainer {
+  margin-left: 10%;
+  display: flex;
+  gap: 50px;
+  margin-top: 25px;
+  margin-bottom: 50px;
+}
+
+.plan1,
+.plan2,
+.plan3 {
+  width: 250px;
+  height: 300px;
+  border: solid black;
+  text-align: center;
+  padding: 20px;
+}
+
+.planNom {
+  font-size: 20px;
+  margin-bottom: 10px;
+}
+
+.planPrix {
+  font-size: 26px;
+  font-weight: bold;
+}
+
+.planDescription {
+  margin-bottom: 25px;
+}
+
+.btnPlan {
+  background-color: gray;
+  border: solid black;
+  padding: 8px 25px;
+  margin-top: 15px;
+}
+
+.footerContainer {
+  display: flex;
+  justify-content: space-between;
+  background-color: lightblue;
+  border: solid;
+  padding: 0px 20px;
+}
+
+footer img {
+  width: 50px;
+  height: 45px;
+  border: 1px solid;
+}
+
+.footerGauche {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footerDroite {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-right: 50px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icons a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 500px) {
+  .bodyContainer {
+    width: 100%;
+  }
+
+  .header {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px;
+  }
+
+  .headerContainer {
+    flex-direction: column;
+    gap: 15px;
+    margin-right: 0;
+  }
+
+  .headerContainer a {
+    margin-left: 0;
+  }
+
+  .headerButtons {
+    gap: 10px;
+  }
+
+  .sectionContainer {
+    flex-direction: column;
+    text-align: center;
+    padding: 20px;
+  }
+
+  .projetDescription {
+    width: 100%;
+    margin-left: 0;
+    margin-top: 20px;
+  }
+
+  .imageProjet1 {
+    margin-left: 0;
+    margin-top: 30px;
+  }
+
+  .imageProjet1 img {
+    width: 280px;
+    height: 180px;
+  }
+
+  .fonctionnalités {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .tableau {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+    gap: 25px;
+  }
+
+  .plansTitre {
+    margin-left: 0;
+    text-align: center;
+  }
+
+  .plansContainer {
+    flex-direction: column;
+    align-items: center;
+    margin-left: 0;
+    gap: 25px;
+  }
+
+  .footerContainer {
+    flex-direction: column;
+    gap: 15px;
+    text-align: center;
+  }
+
+  .footerDroite {
+    margin-right: 0;
+    flex-direction: column;
+  }
+}

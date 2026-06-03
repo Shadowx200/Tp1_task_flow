@@ -1,0 +1,297 @@
+.bodyContainer {
+  max-width: 1200px;
+  margin: auto;
+  background-color: #eef7ff;
+}
+
+body {
+  background-color: bisque;
+}
+
+.header {
+  background-color: lightblue;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 20px;
+  border: solid;
+}
+
+.headerGauche {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.headerGauche h3 {
+  margin: 0;
+}
+
+header img {
+  width: 50px;
+  height: 45px;
+  border: 1px solid;
+}
+
+.headerContainer {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-right: 50px;
+}
+
+a:hover {
+  border-bottom: solid black;
+}
+
+.headerContainer a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: black;
+}
+
+.headerButtons {
+  display: flex;
+}
+
+.btnConnexion {
+  background-color: white;
+  border: solid;
+  padding: 5px 15px;
+}
+
+.btnSinscrire {
+  background-color: gray;
+  border: solid;
+  padding: 5px 15px;
+}
+
+main {
+  border-left: solid;
+  border-right: solid;
+  padding-top: 1px;
+  padding-bottom: 30px;
+}
+
+.tableauBoardContainer {
+  width: 900px;
+  margin: 50px auto;
+}
+
+.tableauBoardIntro {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+.tableauBoardIntro h1 {
+  margin-bottom: 10px;
+}
+
+.tableauBoardIntro p {
+  font-size: 18px;
+}
+
+.resumeContainer {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 40px;
+}
+
+.resumeBoite {
+  width: 250px;
+  border: 2px solid black;
+  text-align: center;
+  padding: 20px;
+  border-radius: 5px;
+}
+
+.resumeBoite h3 {
+  margin-top: 0;
+}
+
+.resumeBoite p {
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.projetsContainer {
+  border: 2px solid black;
+  padding: 20px;
+  margin-bottom: 30px;
+}
+
+.projetsContainer h2 {
+  margin-top: 0;
+}
+
+.projetRecent {
+  border-bottom: 1px solid lightgray;
+  padding: 10px 0;
+}
+
+.btnAjouterProjet {
+  display: block;
+  margin: auto;
+  width: 220px;
+  height: 45px;
+  border: 1px solid black;
+  background-color: gray;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.footerContainer {
+  display: flex;
+  justify-content: space-between;
+  background-color: lightblue;
+  border: solid;
+  padding: 0px 20px;
+}
+
+footer img {
+  width: 50px;
+  height: 45px;
+  border: 1px solid;
+}
+
+.footerGauche {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footerDroite {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  margin-right: 50px;
+}
+
+.icons {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.icons a {
+  text-decoration: none;
+  color: black;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+@media screen and (max-width: 500px) {
+  .bodyContainer {
+    width: 375px;
+    margin: auto;
+    background-color: white;
+  }
+
+  .header {
+    padding: 10px 25px;
+    justify-content: space-between;
+  }
+
+  .headerGauche img {
+    display: none;
+  }
+
+  .headerGauche h3 {
+    font-size: 18px;
+    font-weight: normal;
+  }
+
+  .headerGauche::before {
+    content: "☰";
+    font-size: 20px;
+    margin-right: 60px;
+  }
+
+  .headerGauche::after {
+    content: "👤";
+    font-size: 18px;
+    margin-left: 60px;
+  }
+
+  .headerContainer {
+    display: none;
+  }
+
+  main {
+    padding-bottom: 40px;
+  }
+
+  .tableauBoardContainer {
+    width: 100%;
+    margin: 0 auto;
+    padding-top: 10px;
+    text-align: center;
+  }
+
+  .tableauBoardIntro h1 {
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .tableauBoardIntro p {
+    font-size: 17px;
+  }
+
+  .resumeContainer {
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-bottom: 15px;
+  }
+
+  .resumeBoite {
+    width: 250px;
+    border: 1px solid black;
+    padding: 8px;
+    text-align: center;
+  }
+
+  .resumeBoite h3 {
+    font-size: 16px;
+    margin: 0;
+    font-weight: normal;
+  }
+
+  .resumeBoite p {
+    font-size: 24px;
+    margin: 5px 0 0 0;
+  }
+
+  .projetsContainer {
+    width: 250px;
+    margin: 0 auto 25px auto;
+    border: 1px solid black;
+    padding: 10px;
+    text-align: left;
+  }
+
+  .projetsContainer h2 {
+    display: none;
+  }
+
+  .projetRecent {
+    border-bottom: none;
+    padding: 5px 0;
+  }
+
+  .projetRecent p {
+    font-size: 12px;
+  }
+
+  .btnAjouterProjet {
+    width: 260px;
+    height: 45px;
+    font-size: 20px;
+    margin: 0 auto;
+  }
+
+  footer {
+    display: none;
+  }
+}
